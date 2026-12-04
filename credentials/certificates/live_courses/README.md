@@ -63,8 +63,8 @@
         </details></li>
         <li><details><summary>CyberOps Associate</summary>
             <ul>
-                <li><a href="./cybersecurity/260310_CyberOps_Associate_PH_CNA.pdf">Certificado (PDF) - Cisco</a></li>
-                <li><a href="./cybersecurity/260401_CyberOps_Associate_PH_SNA.pdf">Certificado (PDF) - SENAI</a></li>
+                <li><a href="./cybersecurity/260310_Cert_ild_002_PH_CNA.pdf">Certificado (PDF) - Cisco</a></li>
+                <li><a href="./cybersecurity/260401_Cert_ild_002_PH_SNA.pdf">Certificado (PDF) - SENAI</a></li>
                 <li><a href="https://github.com/PedroHeeger/cisco/tree/main/instructor_led/ild_002">Pasta do Projeto</a></li>
                 <li><strong>Plataforma:</strong> Cisco Networking Academy (CNA)</li>
                 <li><strong>Plataforma:</strong> SENAI-SC</li>
@@ -75,12 +75,17 @@
         </details></li>
         <li><details><summary>Cybersecurity Essentials</summary>
             <ul>
-                <li><a href="./cybersecurity/260815_Cybersecurity_Essentials_PH_CNA.pdf">Certificado (PDF) - Cisco</a></li>
+                <li><a href="./cybersecurity/260815_Cert_ild_004_PH_CNA.pdf">Certificado (PDF) - Cisco (12ª Edição)</a></li>
+                <li><a href="./cybersecurity/260815_Cert_ild_004_PH_CNA.pdf">Certificado (PDF) - Cisco (13ª Edição)</a></li>
+                <li><a href="./cybersecurity/260815_Cert_ild_004_PH_CNA.pdf">Certificado (PDF) - SENAI (12ª Edição)</a></li>
                 <li><a href="https://github.com/PedroHeeger/cisco/tree/main/instructor_led/ild_004">Pasta do Projeto</a></li>
                 <li><strong>Plataforma:</strong> Cisco Networking Academy (CNA)</li>
                 <li><strong>Plataforma:</strong> SENAC-SC</li>
+                <li><strong>Plataforma:</strong> SENAI-SC</li>
                 <li><strong>Carga Horária:</strong> 70 horas</li>
                 <li><strong>Concluído em:</strong> 15/08/2026</li>
+                <li><strong>Concluído em:</strong> 15/08/2026</li>
+                <li><strong>Período:</strong> 15/06/2026 à 15/08/2026</li>
                 <li><strong>Período:</strong> 15/06/2026 à 15/08/2026</li>
             </ul>
         </details></li>
@@ -103,10 +108,10 @@
 
 <details><summary><b>📡 Network</b></summary>
     <ul>
-        <li><details><summary>CCNA Módulo 1: Introduction to Networks</summary>
+        <li><details><summary>CCNA: Introduction to Networks (CCNA-ITN)</summary>
             <ul>
-                <li><a href="./network/251218_ccna-mod1_PH_CNA.pdf">Certificado (PDF) - Cisco</a></li>
-                <li><a href="./network/251230_ccna-mod1_PH_SNA.pdf">Certificado (PDF) - SENAI</a></li>
+                <li><a href="./network/251218_Cert_ild_001_PH_CNA.pdf">Certificado (PDF) - Cisco</a></li>
+                <li><a href="./network/251230_Cert_ild_001_PH_SNA.pdf">Certificado (PDF) - SENAI</a></li>
                 <li><a href="https://github.com/PedroHeeger/cisco/tree/main/instructor_led/ild_001">Pasta do Projeto</a></li>
                 <li><strong>Plataforma:</strong> Cisco Networking Academy (CNA)</li>
                 <li><strong>Plataforma:</strong> SENAI-SC</li>
@@ -117,13 +122,20 @@
         </details></li>
         <li><details><summary>Networking Essentials</summary>
             <ul>
-                <li><a href="./network/260615_networking_essentials_PH_CNA.pdf">Certificado (PDF) - Cisco</a></li>
+                <li><a href="./network/260615_Cert_ild_003_PH_CNA.pdf">Certificado (PDF) - Cisco (12ª Edição)</a></li>
+                <li><a href="./network/261126_Cert_ild_003_PH_CNA.pdf">Certificado (PDF) - Cisco (13ª Edição)</a></li>
+                <li><a href="./network/261126_Cert_ild_003_PH_CNA.pdf">Certificado (PDF) - SENAI</a></li>
+                <li><a href="./network/261125_Notas_ild_003_PH_CNA.png">Knowledge Check</a></li>
+                <li><a href="./network/261125_Notas_ild_003_PH_CNA.png">Notas</a></li>
                 <li><a href="https://github.com/PedroHeeger/cisco/tree/main/instructor_led/ild_003">Pasta do Projeto</a></li>
                 <li><strong>Plataforma:</strong> Cisco Networking Academy (CNA)</li>
                 <li><strong>Plataforma:</strong> SENAC-SC</li>
+                <li><strong>Plataforma:</strong> SENAI-SC</li>
                 <li><strong>Carga Horária:</strong> 70 horas</li>
                 <li><strong>Concluído em:</strong> 15/06/2026</li>
+                <li><strong>Concluído em:</strong> 26/11/2026</li>
                 <li><strong>Período:</strong> 23/04/2026 à 15/06/2026</li>
+                <li><strong>Período:</strong> 29/10/2026 à 30/11/2026</li>
             </ul>
         </details></li>
     </ul>
