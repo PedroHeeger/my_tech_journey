@@ -124,8 +124,8 @@
             <ul>
                 <li><a href="./network/260615_Cert_ild_003_PH_CNA.pdf">Certificado (PDF) - Cisco (12ª Edição)</a></li>
                 <li><a href="./network/261126_Cert_ild_003_PH_CNA.pdf">Certificado (PDF) - Cisco (13ª Edição)</a></li>
-                <li><a href="./network/261126_Cert_ild_003_PH_CNA.pdf">Certificado (PDF) - SENAI</a></li>
-                <li><a href="./network/261125_Notas_ild_003_PH_CNA.png">Knowledge Check</a></li>
+                <li><a href="./network/261218_Cert_ild_003_PH_SNA.pdf">Certificado (PDF) - SENAI</a></li>
+                <li><a href="./network/261126_KC_ild_003_PH_CNA.pdf">Knowledge Check</a></li>
                 <li><a href="./network/261125_Notas_ild_003_PH_CNA.png">Notas</a></li>
                 <li><a href="https://github.com/PedroHeeger/cisco/tree/main/instructor_led/ild_003">Pasta do Projeto</a></li>
                 <li><strong>Plataforma:</strong> Cisco Networking Academy (CNA)</li>
@@ -136,6 +136,20 @@
                 <li><strong>Concluído em:</strong> 26/11/2026</li>
                 <li><strong>Período:</strong> 23/04/2026 à 15/06/2026</li>
                 <li><strong>Período:</strong> 29/10/2026 à 30/11/2026</li>
+            </ul>
+        </details></li>
+        <li><details><summary>CCNA: Switching, Routing, and Wireless Essentials (CCNA-SRWE)</summary>
+            <ul>
+                <li><a href="./network/261216_Cert_ild_005_PH_CNA.pdf">Certificado (PDF) - Cisco</a></li>
+                <li><a href="./network/2601??_Cert_ild_005_PH_IFSP.pdf">Certificado (PDF) - IFSP</a></li>
+                <li><a href="./network/261126_KC_ild_005_PH_CNA.pdf">Knowledge Check</a></li>
+                <li><a href="./network/261215_Notas_ild_005_PH_CNA.png">Notas</a></li>
+                <li><a href="https://github.com/PedroHeeger/cisco/tree/main/instructor_led/ild_005">Pasta do Projeto</a></li>
+                <li><strong>Plataforma:</strong> Cisco Networking Academy (CNA)</li>
+                <li><strong>Plataforma:</strong> IFSP-Araraquara</li>
+                <li><strong>Carga Horária:</strong> 70 horas</li>
+                <li><strong>Concluído em:</strong> 16/12/2026</li>
+                <li><strong>Período:</strong> 17/08/2026 à 03/02/2027</li>
             </ul>
         </details></li>
     </ul>
